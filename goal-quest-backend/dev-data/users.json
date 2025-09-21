@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "67dea90ded60528e0258a001",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "password": "pass1234"
+  },
+  {
+    "_id": "67dea90ded60528e0258a002",
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "password": "pass1234"
+  },
+  {
+    "_id": "67dea90ded60528e0258a003",
+    "name": "Jack Smith",
+    "email": "jack.smith@example.com",
+    "password": "pass1234"
+  }
+]

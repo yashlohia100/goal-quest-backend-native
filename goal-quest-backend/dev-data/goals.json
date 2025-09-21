@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "67dea90ded60528e0258b001",
+    "user": "67dea90ded60528e0258a001",
+    "title": "Complete React Project",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2025-04-20"
+  },
+  {
+    "_id": "67dea90ded60528e0258b002",
+    "user": "67dea90ded60528e0258a001",
+    "title": "Read 5 Books on Self-Development",
+    "priority": "Medium",
+    "status": "Not Started",
+    "dueDate": "2025-04-18"
+  },
+  {
+    "_id": "67dea90ded60528e0258b003",
+    "user": "67dea90ded60528e0258a001",
+    "title": "Workout 5 Times a Week",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2025-04-28"
+  },
+  {
+    "_id": "67dea90ded60528e0258b004",
+    "user": "67dea90ded60528e0258a001",
+    "title": "Learn a New Programming Language",
+    "priority": "Medium",
+    "status": "Not Started",
+    "dueDate": "2025-04-15"
+  },
+  {
+    "_id": "67dea90ded60528e0258b005",
+    "user": "67dea90ded60528e0258a001",
+    "title": "Meditate Daily for 30 Days",
+    "priority": "Low",
+    "status": "Completed",
+    "dueDate": "2025-03-25"
+  },
+  {
+    "_id": "67dea90ded60528e0258b006",
+    "user": "67dea90ded60528e0258a001",
+    "title": "Save $5000 for Emergency Fund",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2025-06-20"
+  },
+  {
+    "_id": "67dea90ded60528e0258b007",
+    "user": "67dea90ded60528e0258a002",
+    "title": "Run a Half Marathon",
+    "priority": "Medium",
+    "status": "Not Started",
+    "dueDate": "2025-04-03"
+  },
+  {
+    "_id": "67dea90ded60528e0258b008",
+    "user": "67dea90ded60528e0258a002",
+    "title": "Start a YouTube Channel",
+    "priority": "Medium",
+    "status": "Not Started",
+    "dueDate": "2025-04-10"
+  },
+  {
+    "_id": "67dea90ded60528e0258b009",
+    "user": "67dea90ded60528e0258a002",
+    "title": "Improve Public Speaking Skills",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2025-05-20"
+  },
+  {
+    "_id": "67dea90ded60528e0258b010",
+    "user": "67dea90ded60528e0258a002",
+    "title": "Cook a New Recipe Every Week",
+    "priority": "Low",
+    "status": "Completed",
+    "dueDate": "2025-03-23"
+  }
+]
